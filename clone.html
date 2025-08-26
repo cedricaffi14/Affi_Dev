@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFF Shop - Vente en Ligne</title>
+    <link rel="stylesheet" href="clone.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Barre de navigation horizontale -->
+    <nav class="navbar">
+        <div class="navbar-left">
+            <div class="logo">
+                <span class="logo-icon"><i class="fas fa-shopping-bag"></i></span>
+                <span class="logo-text">AFF Shop</span>
+            </div>
+            <div class="delivery-info">
+                <span class="delivery-location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>
+                        <div class="delivery-to">Livraison partout en</div>
+                        <div class="delivery-country">Cote d'Ivoire</div>
+                    </span>
+                </span>
+            </div>
+        </div>
+
+        <div class="search-bar">
+            <select class="search-categories">
+                <option>Toutes catégories</option>
+                <option>Électronique</option>
+                <option>Mode</option>
+                <option>Maison</option>
+                <option>Beauté</option>
+                <option>Sports</option>
+            </select>
+            <input type="text" class="search-input" placeholder="Rechercher des produits...">
+            <button class="search-button">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+
+        <div class="navbar-right">
+            <div class="account">
+                <span>Bonjour, Identifiez-vous</span>
+                <div class="account-text">Compte & Listes</div>
+            </div>
+            <div class="returns">
+                <span>Retours</span>
+                <div class="returns-text">et Commandes</div>
+            </div>
+            <div class="cart">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+                <div class="cart-text">Panier</div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Barre de menu secondaire -->
+    <div class="secondary-nav">
+        <div class="secondary-nav-left">
+            <div class="all-menu">
+                <i class="fas fa-bars"></i>
+                <span>Tout</span>
+            </div>
+            <div class="secondary-nav-items">
+                <a href="#">Meilleures Ventes</a>
+                <a href="#">Nouveautés</a>
+                <a href="#">Prime</a>
+                <a href="#">Livres</a>
+                <a href="#">High-Tech</a>
+                <a href="#">Idées Cadeaux</a>
+            </div>
+        </div>
+        <div class="secondary-nav-right">
+            <a href="#">Économisez avec AFFI Shop</a>
+        </div>
+    </div>
+
+    <!-- Contenu principal -->
+    <div class="main-container">
+        <!-- Barre latérale verticale -->
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Catégories</h3>
+                <ul class="sidebar-menu">
+                    <li><a href="#"><i class="fas fa-laptop"></i> Électronique</a></li>
+                    <li><a href="#"><i class="fas fa-tshirt"></i> Mode</a></li>
+                    <li><a href="#"><i class="fas fa-home"></i> Maison</a></li>
+                    <li><a href="#"><i class="fas fa-heart"></i> Beauté</a></li>
+                    <li><a href="#"><i class="fas fa-dumbbell"></i> Sports</a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> Livres</a></li>
+                    <li><a href="#"><i class="fas fa-gamepad"></i> Jeux vidéo</a></li>
+                    <li><a href="#"><i class="fas fa-utensils"></i> Epicerie</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h3 class="sidebar-title">Filtres</h3>
+                <div class="filter-group">
+                    <h4>Prix</h4>
+                    <div class="price-range">
+                        <input type="range" min="0" max="2000000" value="500" class="slider" id="priceRange">
+                        <div class="price-values">
+                            <span>500 FCFA</span>
+                            <span>2000000 FCFA</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <h4>Note moyenne</h4>
+                    <div class="rating-filter">
+                        <div class="star-rating">
+                            <input type="radio" id="5-stars" name="rating" value="5">
+                            <label for="5-stars">★★★★★</label>
+                        </div>
+                        <div class="star-rating">
+                            <input type="radio" id="4-stars" name="rating" value="4">
+                            <label for="4-stars">★★★★☆</label>
+                        </div>
+                        <div class="star-rating">
+                            <input type="radio" id="3-stars" name="rating" value="3">
+                            <label for="3-stars">★★★☆☆</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Contenu des produits -->
+        <main class="product-grid">
+            <div class="banner">
+                <img src="HESKY4.jpg" alt="Bannière promotionnelle">
+            </div>
+
+            <h2 class="section-title">Nos meilleures ventes</h2>
+            <div class="products">
+                <!-- Les produits seront générés par JavaScript -->
+            </div>
+
+            <h2 class="section-title">Nouveautés</h2>
+            <div class="products new-arrivals">
+                <!-- Les produits seront générés par JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <!-- Pied de page -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-section">
+                <h4>À propos de AFF Shop</h4>
+                <ul>
+                    <li><a href="#">Carrières</a></li>
+                    <li><a href="#">À propos de nous</a></li>
+                    <li><a href="#">Relations avec les investisseurs</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Gagnez de l'argent</h4>
+                <ul>
+                    <li><a href="#">Vendez sur AFF Shop</a></li>
+                    <li><a href="#">Devenez partenaire</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Moyens de paiement</h4>
+                <ul>
+                    <li><a href="#">Cartes de crédit</a></li>
+                    <li><a href="#">PayPal</a></li>
+                    <li><a href="#">Paiement à la livraison</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Besoin d'aide ?</h4>
+                <ul>
+                    <li><a href="#">Voir ou suivre vos commandes</a></li>
+                    <li><a href="#">Frais de livraison</a></li>
+                    <li><a href="#">Retours et remplacements</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="footer-logo">
+                <i class="fas fa-shopping-bag"></i>AFF Shop
+            </div>
+            <div class="footer-copyright">
+                &copy; 2025 AFF Shop.com - Tous droits réservés
+            </div>
+        </div>
+    </footer>
+
+    <script src="clone.js"></script>
+</body>
+</html>
